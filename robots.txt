@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Disallow non-content endpoints
+Disallow: /rss$
+Disallow: /*?
+
+Sitemap: https://maof.co.il/sitemap.xml
