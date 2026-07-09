@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Block low-value / duplicate query paths
+Disallow: /search
+Disallow: /*?*
+
+Sitemap: https://maof.co.il/sitemap.xml
